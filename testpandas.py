@@ -14,9 +14,18 @@ df=pd.read_csv("data.csv")
 
 #print(df["Name"].to_string())
 
-legendary_pokemon=df[df["Legendary"]==True]
+#legendary_pokemon=df[df["Legendary"]==True]
 
-print(legendary_pokemon)
+#print(legendary_pokemon)
 
-heavy_pokemon=df[df["Weight"]>100]
-print(heavy_pokemon)
+#@heavy_pokemon=df[df["Weight"]>100]
+#print(heavy_pokemon)
+
+#flying_pokemon=df[(df["Type1"]=="Fire") &
+#                  (df["Type2"]=="Flying")]
+#print(flying_pokemon)
+
+rock_pok=df[(df["Type1"]=="Rock") &
+             (df["Type2"]=="Flying")]
+
+print(rock_pok)
